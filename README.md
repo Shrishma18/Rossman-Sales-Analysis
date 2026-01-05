@@ -1,50 +1,79 @@
-# Data Science Project Template
+# Analysis and Prediction of EasyVisa Applications
 
-This repository contains a baseline structure for uploading a Machine
-Learning / Data Science project to GitHub.
+## 📌 Project Overview
+
+This project focuses on analyzing visa application data and building
+machine learning models to predict whether an application will be
+**approved or denied**.
+
+The goal is to: - Understand factors influencing approval outcomes -
+Build a predictive ML model - Provide insights useful for decision
+support
+
+## 🎯 Objectives
+
+-   Perform data cleaning and preprocessing
+-   Explore patterns and trends in visa applications
+-   Build and evaluate classification models
+-   Communicate findings clearly
+
+## 🗂 Dataset
+
+Includes fields such as: - Case status - Employer information - Job
+category - Prevailing wage - Work location
+
+Replace/edit with actual fields from your dataset if needed.
+
+## 🧹 Data Processing
+
+-   Missing value handling
+-   Encoding categorical fields
+-   Outlier treatment
+-   Feature engineering
+
+## 🤖 Models Used
+
+-   Logistic Regression
+-   Decision Tree / Random Forest
+-   Gradient Boost / XGBoost (optional)
+
+Evaluation Metrics: - Accuracy - Precision / Recall / F1‑Score - ROC‑AUC
+
+## 📊 Key Insights
+
+-   Wage and occupation strongly influence approval
+-   Employers with history of approvals show higher success
+-   Clean data significantly improves prediction accuracy
+
+## 🚀 Tech Stack
+
+-   Python
+-   Pandas / NumPy
+-   Scikit‑learn
+-   Matplotlib / Seaborn
+-   Git & GitHub
 
 ## 📁 Project Structure
 
     project/
-    │
-    ├── data/                # Raw or processed data (avoid uploading sensitive data)
-    ├── notebooks/           # Jupyter notebooks
-    ├── src/                 # Source code (functions, utils, models)
-    ├── models/              # Saved models
-    ├── reports/             # Outputs, visuals, results
-    ├── README.md            # Project documentation
-    └── requirements.txt     # Project dependencies
+      ├── data/
+      ├── notebooks/
+      ├── models/
+      ├── scripts/
+      ├── outputs/
+      └── README.md
 
-## 🚀 Getting Started
+## ▶️ How to Run
 
-### 1️⃣ Clone the repository
+1.  Clone the repository
+2.  Install dependencies
+3.  Open the notebook and run cells
 
-    git clone <your-repo-link>
-    cd project
+## 📝 Conclusion
 
-### 2️⃣ Create a virtual environment (recommended)
+This project demonstrates how machine learning can help predict visa
+approval outcomes and extract meaningful insights from application data.
 
-    python -m venv venv
-    source venv/bin/activate   # Mac/Linux
-    venv\Scripts\activate    # Windows
+------------------------------------------------------------------------
 
-### 3️⃣ Install dependencies
-
-    pip install -r requirements.txt
-
-## 🧠 About This Project
-
-Briefly describe: - Problem statement - Dataset overview - Key steps -
-Final outcome
-
-> Replace this section with details about YOUR project.
-
-## 📝 Notes
-
--   Do NOT upload confidential datasets.
--   Add `.gitignore` to avoid unnecessary files.
--   Keep README updated --- interviewers read it first!
-
-## 📄 License
-
-Add a license if needed (MIT recommended).
+Author: **Shrishma S Kumar**
